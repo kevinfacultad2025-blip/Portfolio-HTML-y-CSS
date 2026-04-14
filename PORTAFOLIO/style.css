@@ -1,0 +1,193 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #20817c;
+    --secondary-color: #10b93a;
+    --background-color: #464646;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color:var(--background-color);
+    color: #e1e1e1;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+    background-color: #1b1b1b;
+    margin: 20px;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+}
+
+.logo h2{
+    font-size: 30px;
+    color: #fff;
+}
+
+.logo span{
+    color: var(--secondary-color);
+}
+
+header ul{
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    gap: 20px;
+    background-color: #bd2c2c;
+    padding: 20px;
+    margin-left: 10px;
+}
+
+header li{
+    display: flex;
+    gap: 20px;
+    
+}
+
+header a:hover{
+    background-color: var(--primary-color);
+    transition: 1.2s;
+}
+
+
+.hero{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    
+    background-image: url("https://img.freepik.com/vector-gratis/patron-estrellas-negras-sobre-fondo-blanco_1110-366.jpg");
+    /*background-image: url("https://media.istockphoto.com/id/486120726/es/foto/3-d-kevin-texto-sobre-fondo-blanco.jpg?s=612x612&w=0&k=20&c=uLrCfE1sUpVVG-t3sCVJbjeKI8zzgxI4vMw2WiBGzc4=");*/
+    background-repeat: no-repeat;
+    background-size:100% 98%;
+    background-attachment: fixed;
+}
+
+.hero img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+}
+
+.hero-content{
+    margin: 30px;
+}
+
+.hero-text{
+    font-size: 24px;
+    font-weight:900;
+    color: #090606;
+    gap: 20px;
+}
+
+.social-links{
+    font-size: 30px;
+    margin-top: 20px;
+}
+
+.experiencia{
+    background-color: #1b1b1b;
+}
+
+.experiencia h2{
+    display: flex;
+    justify-content: center;
+}
+
+.experiencia img{
+    display: flex;
+    justify-content: center !important;
+    width: 200px;
+    height: 200px;
+}
+
+.timeline{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 50px 0;
+}
+
+.habilidades{
+    padding: 30px;
+    text-align: center;
+}
+
+.skills{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.skill{
+    background-color: #2a2a2a;
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.skill:hover{
+    background-color: #10b93a;
+    transition: 1.1s;
+}
+
+.proyectos{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.proyectos-card{
+    display: flex;
+    justify-content: center;
+    background-color: rgb(56, 58, 57);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.proyectos img{
+    margin: 20px;
+    width: 200px;
+    height: 200px;
+    border-radius: 40%;
+}
+
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    padding: 20px;
+    background-color: #1b1b1b;
+    color: #fff;
+}
+
+
+.contacto h3{
+    text-align: center;
+    color: var(--primary-color);
+    font-size: 20px;
+    margin-bottom: 16px;
+}
+
+.contacto-here{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    gap: 5px;
+}
